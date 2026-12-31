@@ -1,6 +1,5 @@
 SELECT customer_number
 FROM Orders
 GROUP BY customer_number
-HAVING MAX(order_number)
-ORDER BY order_number DESC
+ORDER BY COUNT(order_number) DESC
 LIMIT 1;
