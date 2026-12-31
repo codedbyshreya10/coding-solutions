@@ -60,16 +60,15 @@ So the result is customer_number 3.
 ## Solution
 
 **Language:** SQL  
-**Runtime:** 74 ms  
-**Memory:** 0B  
-**Submitted:** 2026-12-31T09:55:52.682Z  
+**Runtime:** 431 ms (beats 60.43%)  
+**Memory:** 0B (beats 100.00%)  
+**Submitted:** 2026-12-31T09:56:00.269Z  
 
 ```sql
 SELECT customer_number
 FROM Orders
 GROUP BY customer_number
-HAVING MAX(order_number)
-ORDER BY order_number DESC
+ORDER BY COUNT(order_number) DESC
 LIMIT 1;
 
 ```
